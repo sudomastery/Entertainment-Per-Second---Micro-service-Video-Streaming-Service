@@ -1,0 +1,106 @@
+# ── Env files ────────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.staging
+# Keep example files
+!.env.example
+
+# ── Node / Frontend ───────────────────────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# ── Python / Backend ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Build / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+MANIFEST
+pip-wheel-metadata/
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+nosetests.xml
+
+# mypy / pyright
+.mypy_cache/
+.dmypy.json
+.pytype/
+.pyre/
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+# Keep Dockerfiles; ignore local override files
+docker-compose.override.yml
+
+# ── Databases / Storage ───────────────────────────────────────────────────────
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+# Local media / uploads
+uploads/
+media/
+tmp/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ── IDEs & Editors ────────────────────────────────────────────────────────────
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.code-snippets
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+*.pem
+*.key
+*.cert
+*.crt
+.cache/
+.parcel-cache/
