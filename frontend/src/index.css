@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-surface text-white font-sans antialiased;
+    scrollbar-width: thin;
+    scrollbar-color: #404040 transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-[#404040] rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-[#606060];
+  }
+}
+
+@layer components {
+  /* Reusable chip / pill button (category filters) */
+  .chip {
+    @apply px-3 py-1.5 rounded-lg text-sm font-medium cursor-pointer
+           bg-surface-elevated text-white hover:bg-surface-overlay
+           transition-colors duration-150 whitespace-nowrap select-none;
+  }
+  .chip-active {
+    @apply bg-white text-black;
+  }
+
+  /* Ghost icon button */
+  .icon-btn {
+    @apply p-2 rounded-full hover:bg-surface-hover transition-colors duration-150
+           flex items-center justify-center;
+  }
+}
+
+/* Video grid — responsive columns matching YouTube */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+}
